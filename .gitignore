@@ -1,0 +1,15 @@
+# Compiled binaries
+runbook-cli
+*.exe
+*.dll
+*.so
+bin/
+
+# Test output & coverage
+*.out
+*.log
+
+# OS & IDE files
+.DS_Store
+.idea/
+.vscode/
